@@ -1,0 +1,32 @@
+### Latency 0
+PUT {{paymentUrl}}/admin/latency
+Content-Type: application/json
+
+{"ms": 0}
+
+### Latency 3000
+PUT {{paymentUrl}}/admin/latency
+Content-Type: application/json
+
+{"ms": 3000}
+
+### Latency 8000
+PUT {{paymentUrl}}/admin/latency
+Content-Type: application/json
+
+{"ms": 8000}
+
+### Failure rate
+PUT {{paymentUrl}}/admin/failure-rate
+Content-Type: application/json
+
+{"rate": 0.2}
+
+### Settings
+GET {{paymentUrl}}/admin/settings
+
+### Payments for an order
+GET {{paymentUrl}}/payments?orderId={{orderId}}
+
+### Payments for seeded order 1
+GET {{paymentUrl}}/payments?orderId=1

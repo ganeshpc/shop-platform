@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Load - probe only" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.shop.load.OrderLoadGenerator" />
+    <module name="load-tools" />
+    <option name="PROGRAM_PARAMETERS" value="--writers=0 --duration=15 --probeIntervalMs=200 --baseUrl=http://localhost:8081" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

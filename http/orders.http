@@ -1,0 +1,41 @@
+### Create an order
+POST {{orderUrl}}/orders
+Content-Type: application/json
+
+{
+  "customerId": "cust-001",
+  "currency": "USD",
+  "items": [
+    {"sku": "MUG-01", "quantity": 2, "unitPrice": 12.50},
+    {"sku": "TEA-02", "quantity": 1, "unitPrice": 8.00}
+  ]
+}
+
+> {%
+    client.global.set("orderId", response.body.id);
+%}
+
+### Get order by id
+GET {{orderUrl}}/orders/{{orderId}}
+
+### List orders for a customer
+GET {{orderUrl}}/orders?customerId=cust-001
+
+### Validation failure
+POST {{orderUrl}}/orders
+Content-Type: application/json
+
+{
+  "customerId": "cust-001",
+  "currency": "USD",
+  "items": []
+}
+
+### Active connections
+GET {{orderUrl}}/actuator/metrics/hikaricp.connections.active
+
+### Pending connections
+GET {{orderUrl}}/actuator/metrics/hikaricp.connections.pending
+
+### Thread dump
+GET {{orderUrl}}/actuator/threaddump

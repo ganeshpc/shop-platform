@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Load - 30 writers 20s" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.shop.load.OrderLoadGenerator" />
+    <module name="load-tools" />
+    <option name="PROGRAM_PARAMETERS" value="--writers=30 --duration=20 --probeIntervalMs=200 --baseUrl=http://localhost:8081" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
